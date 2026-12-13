@@ -2,7 +2,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
-  "Beautiful graphics, terrible battery life, and the back-pain DLC installs itself at thirty. ★★★☆☆";
+  "★★★☆☆ Great graphics, no save points, and the tutorial is just your parents saying 'figure it out' for eighteen years.";
 
 mkdirSync("output", { recursive: true });
 writeFileSync("output/entry.txt", line + "\n", "utf8");
